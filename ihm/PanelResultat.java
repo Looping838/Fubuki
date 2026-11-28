@@ -146,12 +146,12 @@ public class PanelResultat extends JPanel implements ActionListener
         // Adapte le logo et les statistiques affichés selon que la partie est gagnée ou perdue
         if (this.estVictoire)
         {
-            this.lblResultat.setIcon(new ImageIcon("./images/logos/victoire.png"));
+            this.lblResultat.setIcon(new ImageIcon("./images/logos/victoire.gif"));
             this.lblStats.setText(this.temps + " | " + this.frame.getNbValidationsRestantes());
         }
         else
         {
-            this.lblResultat.setIcon(new ImageIcon("./images/logos/defaite.png"));
+            this.lblResultat.setIcon(new ImageIcon("./images/logos/defaite.gif"));
         }
     }
 
